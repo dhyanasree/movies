@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>iBOMMA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:#0f0f0f;
+    color:#fff;
+}
+.navbar{
+    background:#000;
+}
+.search-box input{
+    background:#1c1c1c;
+    border:none;
+    color:#fff;
+}
+.lang-btn button{
+    margin:5px;
+}
+.movie-card{
+    background:#1c1c1c;
+    border-radius:10px;
+    padding:10px;
+}
+.movie-card img{
+    height:300px;
+    object-fit:cover;
+    border-radius:8px;
+}
+.rating{
+    color:gold;
+}
+footer{
+    background:#000;
+    color:#ccc;
+    padding:15px;
+    text-align:center;
+}
+.carousel img{
+    height:420px;
+    object-fit:cover;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fs-3 fw-bold">iBOMMA</a>
+  </div>
+</nav>
+
+<!-- Search -->
+<div class="container text-center mt-4">
+  <div class="search-box mb-3">
+    <input type="text" class="form-control form-control-lg"
+    placeholder="Search Telugu, Hindi, English Movies">
+  </div>
+  <div class="lang-btn">
+    <button class="btn btn-outline-light">Telugu</button>
+    <button class="btn btn-outline-light">English</button>
+    <button class="btn btn-outline-light">Hindi</button>
+  </div>
+</div>
+
+<!-- ✅ SLIDER (from same movie list) -->
+<div id="movieSlider" class="carousel slide mt-4" data-bs-ride="carousel" data-bs-interval="5000">
+
+  <div class="carousel-indicators">
+    <button data-bs-target="#movieSlider" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#movieSlider" data-bs-slide-to="1"></button>
+    <button data-bs-target="#movieSlider" data-bs-slide-to="2"></button>
+    <button data-bs-target="#movieSlider" data-bs-slide-to="3"></button>
+    <button data-bs-target="#movieSlider" data-bs-slide-to="4"></button>
+    <button data-bs-target="#movieSlider" data-bs-slide-to="5"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="https://assets.thehansindia.com/h-upload/feeds/2019/04/20/166274-jersy-2.jpg" class="d-block w-100">
+      <div class="carousel-caption"><h4>Jersey (Telugu)</h4></div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.indianexpress.com/2024/01/MixCollage-10-Jan-2024-12-14-PM-6997.jpg" class="d-block w-100">
+      <div class="carousel-caption"><h4>Hi Nanna (Telugu)</h4></div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://i.ytimg.com/vi/zaq7ssXEAWg/maxresdefault.jpg" class="d-block w-100">
+      <div class="carousel-caption"><h4>Dilwale Dulhania Le Jayenge (Hindi)</h4></div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://xstreamcp-assets-msp.streamready.in/assets/SHEMAROOME/MOVIE/647832f959fcb666645f6423/images/LANDSCAPE_169/xl_image_16_9_airtel_1768905454.jpg" class="d-block w-100">
+      <div class="carousel-caption"><h4>Hum Saath Saath Hain (Hindi)</h4></div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.saymedia-content.com/.image/t_share/MTc2MjY3NTI5ODgxNDYxOTMz/wonder-2017-film-review.jpgs"d-block w-100">
+      <div class="carousel-caption"><h4>Wonder (English)</h4></div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://img.airtel.tv/unsafe/fit-in/1600x0/filters:format(webp)/https://xstreamcp-assets-msp.streamready.in/assets/LIONSGATEPLAY/MOVIE/6492bfba5f85c677750e902c/images/LANDSCAPE_169/ROBINHOODY2018MHI-airtel-cover-poster-1923X1082.jpg?o=production" class="d-block w-100">
+      <div class="carousel-caption"><h4>Robin Hood (English)</h4></div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#movieSlider" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#movieSlider" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- 🎬 MOVIE SECTIONS (UNCHANGED) -->
+<div class="container mt-5">
+
+<h3>Telugu Movies</h3>
+<div class="row g-4">
+  <div class="col-md-4 movie-card">
+    <img src="https://resizing.flixster.com/wmxw5RHsevZqK4laYEv8UjHntKs=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzgwM2Y2NWU3LWM2M2ItNDUzNS05NTg1LWVjYjcwOTJkMzgxMy53ZWJw" class="w-100">
+    <h5>Nani's Gang Leader</h5>
+    <div class="rating">★★★★★</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+
+  <div class="col-md-4 movie-card">
+    <img src="https://resizing.flixster.com/Z_sVCiKKoq71XF9N70SUjQjLqys=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzLzNkZjkxYWVjLTdkMzktNGQ3Yy1iMzljLTM4NWI0MTFmZjM0Zi5qcGc=" class="w-100">
+    <h5>Hi Nanna</h5>
+    <div class="rating">★★★★☆</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+
+  <div class="col-md-4 movie-card">
+    <img src="https://edgroom-blogs.s3.ap-south-1.amazonaws.com/202310082019194181832_1yearofjersey.jpg" class="w-100">
+    <h5>Jersey</h5>
+    <div class="rating">★★★★★</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+</div>
+
+<h3 class="mt-5">Hindi Movies</h3>
+<div class="row g-4">
+  <div class="col-md-4 movie-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9bUk4tzVYT5CWQOmm1oiv1hB5xjaP5HkR0Q&s" class="w-100">
+    <h5>Hum Aapke Hain Koun</h5>
+    <div class="rating">★★★★★</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+
+  <div class="col-md-4 movie-card">
+    <img src="https://static.digit.in/OTT/v2/images/hum-saath-saath-hain-832657.jpg" class="w-100">
+    <h5>Hum Saath Saath Hain</h5>
+    <div class="rating">★★★★☆</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+
+  <div class="col-md-4 movie-card">
+    <img src="https://i.ytimg.com/vi/zaq7ssXEAWg/maxresdefault.jpg" class="w-100">
+    <h5>Dilwale Dulhania Le Jayenge</h5>
+    <div class="rating">★★★★★</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+</div>
+
+<h3 class="mt-5">English Movies</h3>
+<div class="row g-4">
+  <div class="col-md-4 movie-card">
+    <img src="https://lionsgate.brightspotcdn.com/7e/02/bcf4191248b5913992d81e08b8fb/wonder-v2-poster-01.jpg" class="w-100">
+    <h5>Wonder</h5>
+    <div class="rating">★★★★☆</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+
+  <div class="col-md-4 movie-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/3a/Robin_Hood_%282018_film_poster%29.png" class="w-100">
+    <h5>Robin Hood</h5>
+    <div class="rating">★★★☆☆</div>
+    <button class="btn btn-danger w-100">Watch</button>
+  </div>
+</div>
+
+</div>
+
+<!-- Footer -->
+<footer class="mt-5">
+  <p><b>Dhyanasree Vicharapu</b></p>
+  <p>Registration Number: <b>241FJ01010</b></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
